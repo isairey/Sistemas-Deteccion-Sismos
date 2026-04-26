@@ -1,27 +1,151 @@
-## Laravel PHP Framework
+# 🌍 Sistema de Detección de Sismos
 
-[![Build Status](https://travis-ci.org/laravel/framework.svg)](https://travis-ci.org/laravel/framework)
-[![Total Downloads](https://poser.pugx.org/laravel/framework/d/total.svg)](https://packagist.org/packages/laravel/framework)
-[![Latest Stable Version](https://poser.pugx.org/laravel/framework/v/stable.svg)](https://packagist.org/packages/laravel/framework)
-[![Latest Unstable Version](https://poser.pugx.org/laravel/framework/v/unstable.svg)](https://packagist.org/packages/laravel/framework)
-[![License](https://poser.pugx.org/laravel/framework/license.svg)](https://packagist.org/packages/laravel/framework)
+Aplicación web desarrollada con **Laravel (PHP)** para la detección, monitoreo y visualización de actividad sísmica en tiempo real, permitiendo gestionar y analizar información de eventos sísmicos de manera eficiente.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable, creative experience to be truly fulfilling. Laravel attempts to take the pain out of development by easing common tasks used in the majority of web projects, such as authentication, routing, sessions, queueing, and caching.
+---
 
-Laravel is accessible, yet powerful, providing powerful tools needed for large, robust applications. A superb inversion of control container, expressive migration system, and tightly integrated unit testing support give you the tools you need to build any application with which you are tasked.
+## 📌 Descripción
 
-## Official Documentation
+El **Sistema de Detección de Sismos** es una plataforma que permite registrar, consultar y visualizar datos relacionados con movimientos telúricos. Está diseñado para centralizar información sísmica y facilitar su análisis mediante una interfaz clara y estructurada.
 
-Documentation for the framework can be found on the [Laravel website](http://laravel.com/docs).
+El sistema puede integrarse con fuentes externas de datos sísmicos o sensores para obtener información en tiempo real.
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](http://laravel.com/docs/contributions).
+## 🚀 Características
 
-## Security Vulnerabilities
+- 🌍 Monitoreo de actividad sísmica
+- 📍 Registro de ubicación de sismos
+- 📊 Visualización de magnitud, profundidad y fecha
+- 🔍 Búsqueda y filtrado de eventos
+- 🔐 Sistema de autenticación de usuarios
+- 📡 Integración con APIs externas (opcional)
+- 📈 Panel de administración
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell at taylor@laravel.com. All security vulnerabilities will be promptly addressed.
+---
 
-### License
+## 🛠️ Tecnologías utilizadas
 
-The Laravel framework is open-sourced software licensed under the [MIT license](http://opensource.org/licenses/MIT)
+- **Laravel** → Framework PHP  
+- **PHP** → Lógica del servidor  
+- **MySQL** → Base de datos  
+- **HTML5** → Estructura  
+- **CSS3** → Diseño  
+- **JavaScript** → Interactividad  
+
+---
+
+## 📂 Estructura del proyecto
+
+
+sistema-sismos/
+│
+├── 📁 app/
+│ ├── 📁 Models/
+│ ├── 📁 Http/Controllers/
+├── 📁 resources/
+│ ├── 📁 views/
+│ ├── 📁 js/
+│ ├── 📁 css/
+├── 📁 routes/
+│ └── web.php
+├── 📁 database/
+│ ├── 📁 migrations/
+├── 📁 public/
+├── .env
+└── README.md
+
+
+---
+
+## ⚙️ Requisitos
+
+- PHP 7.4 o superior  
+- Composer  
+- MySQL  
+- Servidor local (XAMPP, Laragon, etc.)
+
+---
+
+## 🔧 Instalación
+
+1. Clonar el repositorio:
+```bash
+git clone https://github.com/tuusuario/sistema-sismos.git
+```
+Acceder al proyecto:
+```
+cd sistema-sismos
+```
+Instalar dependencias:
+```
+composer install
+```
+Configurar entorno:
+```
+cp .env.example .env
+```
+Generar clave:
+```
+php artisan key:generate
+Configurar base de datos en .env
+```
+Ejecutar migraciones:
+```
+php artisan migrate
+```
+---
+
+## ▶️ Ejecución
+```
+php artisan serve
+```
+Abrir en navegador:
+```
+http://127.0.0.1:8000
+```
+---
+## 💡 Funcionamiento
+
+El sistema permite:
+
+- Registrar eventos sísmicos
+- Consultar información detallada
+- Visualizar datos organizados
+- Integrar datos en tiempo real desde APIs externas
+
+---
+## 🎨 Interfaz
+
+- Diseño limpio y estructurado
+- Navegación intuitiva
+- Panel administrativo funcional
+
+---
+## 📈 Mejoras futuras
+
+- 🗺️ Integración con mapas interactivos
+- 🔔 Alertas en tiempo real
+- 📊 Gráficas y estadísticas
+- 📱 Versión móvil
+- ☁️ Despliegue en la nube
+- 🤝 Contribuciones
+
+Las contribuciones son bienvenidas:
+```
+Fork del proyecto
+Crear una rama (feature/nueva-funcionalidad)
+Commit de cambios
+Pull Request
+```
+---
+
+## 📄 Licencia
+
+Este proyecto está bajo licencia MIT.
+
+---
+
+## 👨‍💻 Autor
+
+Desarrollado por **Isai Reyes Peña**
