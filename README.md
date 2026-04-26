@@ -37,7 +37,7 @@ El sistema puede integrarse con fuentes externas de datos sísmicos o sensores p
 
 ## 📂 Estructura del proyecto
 
-
+```
 sistema-sismos/
 │
 ├── 📁 app/
@@ -54,7 +54,7 @@ sistema-sismos/
 ├── 📁 public/
 ├── .env
 └── README.md
-
+```
 
 ---
 
@@ -71,11 +71,11 @@ sistema-sismos/
 
 1. Clonar el repositorio:
 ```bash
-git clone https://github.com/tuusuario/sistema-sismos.git
+git clone https://github.com/isairey/Sistemas-Deteccion-Sismos.git
 ```
 Acceder al proyecto:
 ```
-cd sistema-sismos
+cd Sistemas-Deteccion-Sismos
 ```
 Instalar dependencias:
 ```
